@@ -292,6 +292,7 @@ const categoryThemeRegistry = {
     "CANDY": { icon: "fa-solid fa-candy-cane", color: "#db2777", bg: "#fdf2f8" },
     "COLD GOODS": { icon: "fa-solid fa-snowflake", color: "#06b6d4", bg: "#ecfeff" },
     "HOME GOODS": { icon: "fa-solid fa-house-laptop", color: "#4f46e5", bg: "#e0e7ff" },
+    "BEAUTY & HYGIENE": { icon: "fa-solid fa-spa", color: "#0d9488", bg: "#ccfbf1" },
     "HYGIENE": { icon: "fa-solid fa-soap", color: "#0d9488", bg: "#f0fdf4" },
     "SCHOOL SUPPLIES": { icon: "fa-solid fa-pen-nib", color: "#7c3aed", bg: "#f5f3ff" },
     "UNCATEGORIZED": { icon: "fa-solid fa-box", color: "#64748b", bg: "#f8fafc" }
